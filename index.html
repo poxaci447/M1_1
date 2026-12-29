@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김휘성 | 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="메인 네비게이션">
+      <a href="#hero" class="logo">김휘성</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="다크 모드 전환"
+          aria-pressed="false"
+        >
+          다크 모드
+        </button>
+        <button
+          type="button"
+          id="hamburger-btn"
+          class="hamburger-btn"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero 섹션 -->
+    <section id="hero" class="hero section">
+      <div class="container hero-content">
+        <p class="hero-badge">Developer Portfolio</p>
+        <h1 class="hero-title">안녕하세요, 곧 25살 김휘성입니다.</h1>
+        <p class="hero-subtitle">
+          원리를 끝까지 파고들어 코드로 증명하는 컴퓨터공학 전공 개발자입니다.<br />
+          꾸준한 운동으로 다진 체력과 끈기로 매일 한 걸음씩 성장하고 있습니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn-outline">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About 섹션 -->
+    <section id="about" class="about section fade-in">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-image-wrap">
+            <img
+              src="images/profile.svg"
+              alt="김휘성 개발자 기본 프로필 아바타"
+              class="profile-image"
+            />
+          </div>
+          <div class="about-text">
+            <h3>탄탄한 기본기와 꾸준함을 무기로 삼습니다</h3>
+            <p>
+              컴퓨터공학을 전공하며 인공지능과 정보보안 분야를 중심으로 학습하고 있습니다.
+              단순히 도구를 사용하는 데 그치지 않고, 내부 동작 원리를 이해한 뒤 직접 구현하며
+              문제를 해결하는 과정을 즐깁니다.
+            </p>
+            <p>
+              개발 외의 시간에는 웨이트 트레이닝을 꾸준히 하며 체력과 자기 관리 루틴을 지키고 있습니다.
+              매일 무게를 쌓아 올리듯, 어려운 기술 과제 앞에서도 쉽게 물러서지 않고
+              끝까지 해내는 성실함과 끈기가 저의 가장 큰 강점입니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills 섹션 -->
+    <section id="skills" class="skills section fade-in">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-desc">주로 다루는 핵심 언어와 개발 환경입니다.</p>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-tag">Language</span>
+            <h3>Python</h3>
+            <p>알고리즘 구현, 데이터 처리, 시뮬레이터 및 AI 기초 실습에 주로 활용합니다.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-tag">Language</span>
+            <h3>C++</h3>
+            <p>자료구조, 메모리 구조 이해, 컴퓨터 구조 및 저수준 시스템 구현에 사용합니다.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-tag">OS / Environment</span>
+            <h3>Linux</h3>
+            <p>Ubuntu 환경에서 셸 명령어, 파일 시스템, 프로세스 및 개발 환경을 다룹니다.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-tag">Version Control</span>
+            <h3>Git / GitHub</h3>
+            <p>기능 단위 커밋, 브랜치 분기·병합, 원격 저장소 협업 및 문서화를 관리합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects 섹션 (GitHub API 연동) -->
+    <section id="projects" class="projects section fade-in">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">GitHub API를 통해 불러온 공개 저장소 목록입니다.</p>
+        <div id="projects-container" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="contact section fade-in">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">궁금한 점이나 협업 제안이 있다면 편하게 메시지를 남겨 주세요.</p>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">이름</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              placeholder="이름을 입력해 주세요"
+              autocomplete="name"
+              required
+            />
+            <p id="name-error" class="error-message" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">이메일</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="example@email.com"
+              autocomplete="email"
+              required
+            />
+            <p id="email-error" class="error-message" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">메시지</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              placeholder="전달하실 내용을 입력해 주세요"
+              required
+            ></textarea>
+            <p id="message-error" class="error-message" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit">메시지 보내기</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="copyright">&copy; 2026 김휘성. All rights reserved.</p>
+      <div class="social-links">
+        <a
+          href="https://github.com/poxaci447"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+        >
+          GitHub
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    id="scroll-top-btn"
+    class="scroll-top-btn"
+    aria-label="페이지 맨 위로 이동"
+  >
+    ↑
+  </button>
+</body>
+</html>
