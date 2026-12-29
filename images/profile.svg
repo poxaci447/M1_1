@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="김휘성 프로필 아바타">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#bgGrad)" />
+  <circle cx="120" cy="92" r="38" fill="#f8fafc" />
+  <path d="M52 206 C56 160, 84 142, 120 142 C156 142, 184 160, 188 206 Z" fill="#f8fafc" />
+  <rect x="86" y="178" width="68" height="28" rx="6" fill="#1e293b" />
+  <text x="120" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
+</svg>
